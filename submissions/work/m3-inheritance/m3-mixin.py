@@ -1,6 +1,7 @@
 class DescribeMixin:
     def describe(self):
-        return f"{type(self).__name__}({', '.join(f'{key}={value!r}' for key, value in vars(self).items())})"
+        parts = [f"{key}={value!r}" for key, value in vars(self).items()]
+        return f"{type(self).__name__}({', '.join(parts)})"
 
 
 class Person:
@@ -14,7 +15,7 @@ class Point(DescribeMixin):
         self.y = y
 
 
-class Student(Person, DescribeMixin):
+class Student(DescribeMixin, Person):
     def __init__(self, name, marks):
         super().__init__(name)
         self.marks = marks

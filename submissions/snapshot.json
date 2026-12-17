@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:20:39Z",
+  "generated_at": "2026-12-17T09:56:45Z",
   "installation_id": "00382335-76a7-4eaa-9a64-e956e1db3781",
   "integrity_flags": [],
-  "log_head_hash": "31e1ae4a3716f177e91b7e54357226021f4dee785e9ae9967dcbaed6cd7ad728",
-  "log_head_seq": 68,
-  "previous_commit": "b2e150fd9efeaf518fd7ea0de33d5f86f518e372",
-  "previous_snapshot_hash": "41a1b680b4777ef776a92953fef55a0e285ec26297d7b845238ff6714f52f740",
+  "log_head_hash": "e3f86d81282845b2e1d8de025cc4a1f4f064e286d515785462c8d5205f3a99cd",
+  "log_head_seq": 97,
+  "previous_commit": "d260e9ae3e6e27f99fe0e9d11399cb89be2a7e88",
+  "previous_snapshot_hash": "512a404c9bda5bb7ec8b921d3ccc009615857f644861c170dbccca2c2d038a46",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "baa86ef3-7c67-4524-a600-c2df22b87e28",
+  "snapshot_id": "b3fa6e2c-a6ac-4bf4-b22a-13127f843484",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-17T08:17:18Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-17T09:21:55Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -321,7 +325,7 @@
           },
           {
             "activity_id": "m3-fill-super",
-            "attempts": 1,
+            "attempts": 4,
             "best_score": {
               "max": 3,
               "score": 3
@@ -330,7 +334,7 @@
           },
           {
             "activity_id": "m3-fix-super",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -339,7 +343,7 @@
           },
           {
             "activity_id": "m3-is-a",
-            "attempts": 1,
+            "attempts": 3,
             "best_score": {
               "max": 1,
               "score": 1
@@ -357,7 +361,7 @@
           },
           {
             "activity_id": "m3-mixin",
-            "attempts": 2,
+            "attempts": 4,
             "best_score": {
               "max": 2,
               "score": 2
@@ -366,7 +370,7 @@
           },
           {
             "activity_id": "m3-order-mro",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -375,7 +379,7 @@
           },
           {
             "activity_id": "m3-payroll",
-            "attempts": 2,
+            "attempts": 7,
             "best_score": {
               "max": 2,
               "score": 2
@@ -384,7 +388,7 @@
           },
           {
             "activity_id": "m3-predict-chain",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -393,7 +397,7 @@
           },
           {
             "activity_id": "m3-predict-diamond",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -402,7 +406,7 @@
           },
           {
             "activity_id": "m3-predict-isinstance",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -411,7 +415,7 @@
           },
           {
             "activity_id": "m3-predict-override",
-            "attempts": 1,
+            "attempts": 3,
             "best_score": {
               "max": 1,
               "score": 1
@@ -430,7 +434,10 @@
         ],
         "activities_passed": 12,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 6500
+        },
         "module_id": "m3-inheritance"
       },
       {
@@ -740,7 +747,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 233
+    "xp_total": 243
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",

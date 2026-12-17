@@ -1,3 +1,4 @@
+
 class Employee:
     def __init__(self, name, salary):
         self.name = name
@@ -28,13 +29,11 @@ class Intern(Employee):
         return self.stipend
 
 
-# Creating objects
 staff = [
     Employee("Asha", 60000),
     Manager("Meena", 80000, 5000),
     Intern("Ravi", 12000)
 ]
 
-# Displaying details
 for person in staff:
     print(person.describe())
